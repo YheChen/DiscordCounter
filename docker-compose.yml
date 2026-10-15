@@ -1,0 +1,22 @@
+name: discord-counter
+
+services:
+  bot:
+    build: .
+    container_name: discord-counter
+    env_file:
+      - path: .env  # holds DISCORD_TOKEN; written by set-token.sh
+        required: false
+    environment:
+      DATABASE_PATH: /app/data/counter.db
+    volumes:
+      - data:/app/data
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+volumes:
+  data:

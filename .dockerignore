@@ -1,0 +1,8 @@
+# Send only what the image needs; this also keeps .env out of the build context.
+*
+!bot.py
+!counter.py
+!storage.py
+!requirements.txt
+!tests/
+**/__pycache__
