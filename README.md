@@ -65,3 +65,7 @@ DISCORD_TOKEN=... .venv/bin/python bot.py   # or put DISCORD_TOKEN in .env
 
 Don't run a local copy with the same token while the T14 copy is running: both would count
 messages, each into its own database.
+
+## License
+
+Released under the [MIT License](LICENSE).
